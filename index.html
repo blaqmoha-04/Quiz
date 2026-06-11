@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head><title>Quiz</title></head>
+<body>
+<script>
+    let score = 0;
+
+    const answer1 = prompt('Q1: What language styles a webpage?');
+    if (answer1.toLowerCase().trim() == 'css') {
+        score = score + 1;
+        alert(`Your answer is correct. Your score is now ${score}`);
+    } else {
+        alert(`Your answer is wrong, the correct answer is CSS. Your score is ${score}`);
+    }
+
+    const answer2 = prompt('Q2: What tag shows an image on a webpage?');
+    if (answer2.toLowerCase().trim() == 'img') {
+        score = score + 1;
+        alert(`Your answer is correct. Your score is now ${score}`);
+    } else {
+        alert(`Your answer is wrong, the correct answer is img. Your score is ${score}`);
+    }
+
+    const answer3 = prompt('Q3: What keyword creates a variable in modern JS?');
+    if (answer3.toLowerCase().trim() == 'let' || answer3.toLowerCase().trim() == 'const') {
+        score = score + 1;
+        alert(`Your answer is correct. Your score is now ${score}`);
+    } else {
+        alert(`Your answer is wrong, the correct answer is let or const. Your score is ${score}`);
+    }
+
+    const answer4 = prompt('Q4: What object represents the webpage in JS?');
+    if (answer4.toLowerCase().trim() == 'document') {
+        score = score + 1;
+        alert(`Your answer is correct. Your score is now ${score}`);
+    } else {
+        alert(`Your answer is wrong, the correct answer is document. Your score is ${score}`);
+    }
+
+    const answer5 = prompt('Q5: What CSS property value centers text horizontally?');
+    if (answer5.toLowerCase().trim() == 'center') {
+        score = score + 1;
+        alert(`Your answer is correct. Your score is now ${score}`);
+    } else {
+        alert(`Your answer is wrong, the correct answer is center. Your score is ${score}`);
+    }
+
+    alert(`Quiz finished! Your final score is ${score} out of 5. Congratulations!`);
+</script>
+</body>
+</html>
